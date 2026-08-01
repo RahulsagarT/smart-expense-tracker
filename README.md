@@ -4,8 +4,6 @@
 
 Smart Expense Tracker API is a RESTful API built using FastAPI. It allows users to manage daily expenses by adding, viewing, filtering, and calculating total expenses. The application stores expense data in a JSON file and uses Pydantic for request validation.
 
-
-
 ## Features
 
 - Add a new expense
@@ -26,6 +24,7 @@ Smart Expense Tracker API is a RESTful API built using FastAPI. It allows users 
 
 ## Project Structure
 
+```text
 expense-tracker/
 ├── README.md
 ├── AI_NOTES.md
@@ -40,6 +39,7 @@ expense-tracker/
 └── tests/
     ├── __init__.py
     └── test_api.py
+```
 
 ## Installation
 
@@ -65,17 +65,16 @@ http://127.0.0.1:8000/docs
 
 to access the Swagger UI.
 
-
 ## API Endpoints
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | / | Returns a welcome message |
-| POST | /expenses | Adds a new expense |
-| GET | /expenses | Returns all expenses |
-| GET | /expenses?category=Food | Returns expenses filtered by category |
-| GET | /expenses/total | Returns the total expense amount |
-| DELETE | /expenses/{expense_id} | Deletes an expense |
+| Method | Endpoint                | Description                           |
+| ------ | ----------------------- | ------------------------------------- |
+| GET    | /                       | Returns a welcome message             |
+| POST   | /expenses               | Adds a new expense                    |
+| GET    | /expenses               | Returns all expenses                  |
+| GET    | /expenses?category=Food | Returns expenses filtered by category |
+| GET    | /expenses/total         | Returns the total expense amount      |
+| DELETE | /expenses/{expense_id}  | Deletes an expense                    |
 
 ## Sample Request
 
@@ -98,4 +97,3 @@ Run the tests using:
 ```bash
 pytest
 ```
-
