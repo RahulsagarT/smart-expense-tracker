@@ -1,0 +1,30 @@
+[
+    {
+        "id": 2,
+        "title": "Uber",
+        "amount": 250.0,
+        "category": "Travel",
+        "date": "2026-08-01"
+    },
+    {
+        "id": 3,
+        "title": "Coffee",
+        "amount": 150.0,
+        "category": "Food",
+        "date": "2026-08-01"
+    },
+    {
+        "id": 4,
+        "title": "Movie",
+        "amount": 500.0,
+        "category": "Entertainment",
+        "date": "2026-08-01"
+    },
+    {
+        "id": 1,
+        "title": "Pizza",
+        "amount": 350.0,
+        "category": "Food",
+        "date": "2026-08-01"
+    }
+]
